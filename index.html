@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AnyTasker Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<header class="main-header">
+  <h1>AnyTasker Pro</h1>
+  <p>All-in-one Free Online Tools</p>
+
+  <button id="themeToggle" title="Toggle Theme">
+    <i class="fas fa-moon"></i>
+  </button>
+</header>
+
+<main class="tool-container">
+
+  <!-- IMAGE TOOLS -->
+  <section>
+    <h2>Image Tools</h2>
+    <div class="tool-grid">
+      <div class="tool-card" onclick="openTool('image-compress')">Image Compressor</div>
+      <div class="tool-card" onclick="openTool('image-resize')">Image Resizer</div>
+      <div class="tool-card" onclick="openTool('image-convert')">Image Converter</div>
+      <div class="tool-card" onclick="openTool('bg-remove')">Background Remover</div>
+      <div class="tool-card" onclick="openTool('image-to-pdf')">Image to PDF</div>
+    </div>
+  </section>
+
+  <!-- PDF TOOLS -->
+  <section>
+    <h2>PDF Tools</h2>
+    <div class="tool-grid">
+      <div class="tool-card" onclick="openTool('pdf-merge')">PDF Merger</div>
+      <div class="tool-card" onclick="openTool('pdf-split')">PDF Splitter</div>
+      <div class="tool-card" onclick="openTool('pdf-text')">PDF to Text</div>
+      <div class="tool-card" onclick="openTool('pdf-word')">PDF to Word</div>
+    </div>
+  </section>
+
+  <!-- TEXT & CALC TOOLS -->
+  <section>
+    <h2>Text & Calculator Tools</h2>
+    <div class="tool-grid">
+      <div class="tool-card" onclick="openTool('text-summary')">Text Summarizer</div>
+      <div class="tool-card" onclick="openTool('word-counter')">Word Counter</div>
+      <div class="tool-card" onclick="openTool('math-solver')">Math Solver</div>
+      <div class="tool-card" onclick="openTool('gpa-calculator')">GPA Calculator</div>
+    </div>
+  </section>
+
+</main>
+
+<!-- TOOL POPUP -->
+<div id="toolModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeTool()">&times;</span>
+    <div id="toolUI">
+      <!-- Tool UI injected by app.js -->
+    </div>
+  </div>
+</div>
+
+<!-- Main JS -->
+<script src="app.js"></script>
+</body>
+</html>
